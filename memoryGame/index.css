@@ -1,0 +1,28 @@
+body {
+  background-color: aliceblue; 
+}
+
+h1 {
+  font-size: 80px;
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+p, #coords {
+  font-family: verdana;
+  font-size: 30px;
+
+}
+#zero, #zero1, #zero2, #zero3,
+#zero4, #zero5 {
+    width: 300px;
+    filter: blur(10px);       /* make image blurry */
+    transition: filter 0.5s;  /* smooth animation */
+    cursor: pointer;
+}
+div, #map{
+  width: 500px;
+  height: 300px;
+  border-style: dashed;
+}
+
